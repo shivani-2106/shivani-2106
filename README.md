@@ -14,15 +14,13 @@
 
 🎓 Final Year **B.Tech Information Technology** Student
 
-💡 Passionate about **Cloud Computing, Artificial Intelligence and Full Stack Development**
+💡 Passionate about **Cloud Computing, Software development**
 
-☁️ Strong understanding of **AWS Cloud Services, Distributed Systems and Scalable Applications**
+☁️ Strong understanding of **AWS Cloud Services, Distributed Systems, and Scalable Applications**
 
 🧠 Strong **Logical Thinking**, **Problem Solving**, **DSA**, and **System Design Fundamentals**
 
 🚀 Love building real-world applications that solve practical problems using AI and Cloud technologies.
-
-🎯 Currently preparing for Product-Based Company Placements.
 
 ---
 
@@ -43,31 +41,28 @@
 
 ### AI / ML
 
-- Hugging Face Transformers
 - PyTorch
+- PDFPlumber
+- Hugging Face Transformers
 - NLLB-200
 - Google Text-to-Speech
-- PDFPlumber
 - Streamlit
 
 ### Cloud
 
 - AWS Fundamentals
-- EC2
-- S3
-- IAM
-- VPC
 - Cloud Computing Concepts
 - Docker (Basics)
+- Kubernetes (Basics)
 - CI/CD Basics
 
 ---
 
 # 💼 Featured Projects
 
-## 🌐 Noria (Mozhi Amudhu)
+## 🌐 Mozhi Amudhu
 
-### AI Powered Multilingual Government Circular Assistant
+### AI-Powered Multilingual Government Circular Assistant
 
 ✨ Features
 
@@ -76,7 +71,7 @@
 - Simplified Summaries
 - Translation into Regional Languages
 - Text-to-Speech
-- User Friendly Streamlit Interface
+- User-Friendly Streamlit Interface
 
 **Tech Used**
 
@@ -111,7 +106,7 @@
 
 ✨ Features
 
-- Role Based Authentication
+- Role-Based Authentication
 - Customer Management
 - Employee Management
 - Admin Dashboard
@@ -139,10 +134,6 @@
 ✅ REST API Development
 
 ✅ Database Design
-
-✅ Full Stack Web Development
-
-✅ Artificial Intelligence Applications
 
 ---
 
